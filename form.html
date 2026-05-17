@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forms Page</title>
+  <style>
+    body { background: #e8f5e9; font-family: Georgia, serif; margin: 0; padding: 20px; }
+    header { background: #1b5e20; color: white; padding: 20px; text-align: center; border-radius: 8px; }
+    nav { background: #2e7d32; padding: 10px; text-align: center; border-radius: 8px; margin: 10px 0; }
+    nav a { color: #ccff90; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .content { background: white; padding: 20px; border-radius: 8px; }
+    .form-section { background: #f1f8e9; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 5px solid #4caf50; }
+    label { display: block; font-weight: bold; color: #1b5e20; margin: 12px 0 4px; }
+    input[type="text"],
+    input[type="password"],
+    input[type="email"],
+    select,
+    textarea { width: 100%; max-width: 400px; padding: 8px; border: 1px solid #81c784; border-radius: 4px; font-size: 14px; box-sizing: border-box; }
+    textarea { height: 100px; resize: vertical; }
+    .btn-submit { background: #2e7d32; color: white; padding: 10px 25px; border: none; border-radius: 4px; cursor: pointer; font-size: 15px; margin-right: 10px; }
+    .btn-reset { background: #c62828; color: white; padding: 10px 25px; border: none; border-radius: 4px; cursor: pointer; font-size: 15px; }
+    .btn-submit:hover { background: #1b5e20; }
+    .btn-reset:hover { background: #b71c1c; }
+    .radio-group, .checkbox-group { margin: 5px 0; }
+    .radio-group label, .checkbox-group label { display: inline; font-weight: normal; color: #333; }
+    footer { text-align: center; margin-top: 20px; color: #555; }
+    h2 { color: #1b5e20; }
+    .success-msg { display: none; background: #c8e6c9; padding: 15px; border-radius: 8px; text-align: center; color: #1b5e20; font-weight: bold; font-size: 18px; margin-top: 15px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📝 Forms Page</h1>
+    <p><i>HTML Form Elements</i></p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="multimedia.html">🎬 Multimedia</a>
+    <a href="lists.html">📋 Lists</a>
+    <a href="tables.html">📊 Tables</a>
+    <a href="frames.html">🖼️ Frames</a>
+    <a href="form.html">📝 Form</a>
+    <a href="mcq.html">❓ MCQ</a>
+  </nav>
+
+  <div class="content">
+    <h2>Student Registration Form</h2>
+
+    <form action="#" method="post" onsubmit="showSuccess(event)">
+
+      <!-- TEXT FIELDS -->
+      <div class="form-section">
+        <h3>1. Personal Information (Text Fields)</h3>
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" name="phone" placeholder="e.g. +371 2000 0000">
+      </div>
+
+      <!-- PASSWORD FIELD -->
+      <div class="form-section">
+        <h3>2. Account Security (Password Field)</h3>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+        <label for="confirm_password">Confirm Password:</label>
+        <input type="password" id="confirm_password" name="confirm_password" placeholder="Repeat your password" required>
+      </div>
+
+      <!-- RADIO BUTTONS -->
+      <div class="form-section">
+        <h3>3. Gender (Radio Buttons)</h3>
+
+        <div class="radio-group">
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male"> &nbsp; Male</label>
+        </div>
+        <div class="radio-group">
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female"> &nbsp; Female</label>
+        </div>
+        <div class="radio-group">
+          <input type="radio" id="other" name="gender" value="other">
+          <label for="other"> &nbsp; Prefer not to say</label>
+        </div>
+      </div>
+
+      <!-- CHECKBOXES -->
+      <div class="form-section">
+        <h3>4. Interests (Checkboxes)</h3>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="html" name="interests" value="html">
+          <label for="html"> &nbsp; HTML &amp; CSS</label>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="js" name="interests" value="javascript">
+          <label for="js"> &nbsp; JavaScript</label>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="python" name="interests" value="python">
+          <label for="python"> &nbsp; Python</label>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="databases" name="interests" value="databases">
+          <label for="databases"> &nbsp; Databases</label>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="design" name="interests" value="design">
+          <label for="design"> &nbsp; Web Design</label>
+        </div>
+      </div>
+
+      <!-- DROPDOWN MENU -->
+      <div class="form-section">
+        <h3>5. Course Selection (Dropdown Menu)</h3>
+
+        <label for="course">Select your course:</label>
+        <select id="course" name="course">
+          <option value="">-- Choose a course --</option>
+          <option value="web_basic">Web Technologies (Basic)</option>
+          <option value="web_advanced">Web Technologies (Advanced)</option>
+          <option value="databases">Database Management</option>
+          <option value="programming">Programming Fundamentals</option>
+          <option value="networking">Computer Networking</option>
+          <option value="cybersecurity">Cybersecurity Basics</option>
+        </select>
+
+        <label for="year" style="margin-top:15px;">Study Year:</label>
+        <select id="year" name="year">
+          <option value="1">1st Year</option>
+          <option value="2">2nd Year</option>
+          <option value="3">3rd Year</option>
+          <option value="4">4th Year (Final)</option>
+        </select>
+      </div>
+
+      <!-- TEXTAREA -->
+      <div class="form-section">
+        <h3>6. About Yourself (Textarea)</h3>
+
+        <label for="about">Tell us about yourself:</label>
+        <textarea id="about" name="about" placeholder="Write a short description about yourself, your goals, and why you chose this course..."></textarea>
+
+        <label for="feedback" style="margin-top:15px;">Feedback / Comments:</label>
+        <textarea id="feedback" name="feedback" placeholder="Any questions or comments?"></textarea>
+      </div>
+
+      <!-- FILE UPLOAD -->
+      <div class="form-section">
+        <h3>7. Document Upload (File Upload)</h3>
+
+        <label for="cv">Upload your CV / Resume:</label>
+        <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx">
+
+        <label for="photo" style="margin-top:15px;">Upload your Photo:</label>
+        <input type="file" id="photo" name="photo" accept="image/*">
+      </div>
+
+      <!-- SUBMIT & RESET BUTTONS -->
+      <div class="form-section">
+        <h3>8. Submit or Reset</h3>
+        <input type="submit" value="✅ Submit Form" class="btn-submit">
+        <input type="reset" value="🔄 Reset Form" class="btn-reset">
+      </div>
+
+    </form>
+
+    <div class="success-msg" id="successMsg">
+      ✅ Form submitted successfully! Thank you, Shokhmirzo! 🎉
+    </div>
+
+  </div>
+
+  <footer>
+    <p><small>&copy; 2025 Shokhmirzo Abdukhalilov | ISMA University</small></p>
+  </footer>
+
+  <script>
+    function showSuccess(event) {
+      event.preventDefault();
+      document.getElementById('successMsg').style.display = 'block';
+      window.scrollTo(0, document.body.scrollHeight);
+    }
+  </script>
+
+</body>
+</html>

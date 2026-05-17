@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multimedia Page</title>
+  <style>
+    body { background: #e8f5e9; font-family: Georgia, serif; margin: 0; padding: 20px; }
+    header { background: #2e7d32; color: white; padding: 20px; text-align: center; border-radius: 8px; }
+    nav { background: #388e3c; padding: 10px; text-align: center; border-radius: 8px; margin: 10px 0; }
+    nav a { color: #ffeb3b; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .content { background: white; padding: 20px; border-radius: 8px; }
+    .img-box { text-align: center; margin: 20px; padding: 15px; background: #f1f8e9; border-radius: 8px; border: 2px dashed #81c784; }
+    footer { text-align: center; margin-top: 20px; color: #555; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎬 Multimedia Page</h1>
+    <p><i>Images and Media Content</i></p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="multimedia.html">🎬 Multimedia</a>
+    <a href="lists.html">📋 Lists</a>
+    <a href="tables.html">📊 Tables</a>
+    <a href="frames.html">🖼️ Frames</a>
+    <a href="form.html">📝 Form</a>
+    <a href="mcq.html">❓ MCQ</a>
+  </nav>
+
+  <div class="content">
+    <h2>Image Examples</h2>
+
+    <!-- Image 1: Using a placeholder image service -->
+    <div class="img-box">
+      <h3>1. Nature Image</h3>
+      <img 
+        src="https://picsum.photos/400/250?random=10" 
+        alt="Beautiful nature landscape photo" 
+        width="400" 
+        height="250"
+      >
+      <p><b>Alt:</b> "Beautiful nature landscape photo" | <b>Width:</b> 400px | <b>Height:</b> 250px</p>
+    </div>
+
+    <!-- Image 2 -->
+    <div class="img-box">
+      <h3>2. City Image</h3>
+      <img 
+        src="https://picsum.photos/350/200?random=20" 
+        alt="Modern city skyline aerial view" 
+        width="350" 
+        height="200"
+      >
+      <p><b>Alt:</b> "Modern city skyline aerial view" | <b>Width:</b> 350px | <b>Height:</b> 200px</p>
+    </div>
+
+    <!-- Image 3: Small image -->
+    <div class="img-box">
+      <h3>3. Small Thumbnail Image</h3>
+      <img 
+        src="https://picsum.photos/150/150?random=30" 
+        alt="Small thumbnail preview image" 
+        width="150" 
+        height="150"
+      >
+      <p><b>Alt:</b> "Small thumbnail preview image" | <b>Width:</b> 150px | <b>Height:</b> 150px</p>
+    </div>
+
+    <h2>About Images in HTML</h2>
+    <p>
+      The <tt>&lt;img&gt;</tt> tag is used to embed images in HTML. 
+      Important attributes include:
+    </p>
+    <ul>
+      <li><b>src</b> — the source URL or path of the image</li>
+      <li><b>alt</b> — alternative text shown if image fails to load</li>
+      <li><b>width</b> — the width of the image in pixels</li>
+      <li><b>height</b> — the height of the image in pixels</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p><small>&copy; 2025 Shokhmirzo Abdukhalilov | ISMA University</small></p>
+  </footer>
+
+</body>
+</html>

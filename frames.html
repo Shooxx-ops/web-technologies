@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Frames Page</title>
+  <style>
+    body { background: #f3e5f5; font-family: Georgia, serif; margin: 0; padding: 20px; }
+    header { background: #6a1b9a; color: white; padding: 20px; text-align: center; border-radius: 8px; }
+    nav { background: #7b1fa2; padding: 10px; text-align: center; border-radius: 8px; margin: 10px 0; }
+    nav a { color: #f8bbd0; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .content { background: white; padding: 20px; border-radius: 8px; }
+    .frame-container { border: 3px solid #9c27b0; border-radius: 8px; overflow: hidden; margin: 15px 0; }
+    iframe { display: block; width: 100%; border: none; }
+    .note { background: #f3e5f5; padding: 10px; border-left: 4px solid #9c27b0; margin: 10px 0; }
+    footer { text-align: center; margin-top: 20px; color: #555; }
+    .side-by-side { display: flex; gap: 10px; }
+    .side-by-side .frame-container { flex: 1; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🖼️ Frames Page</h1>
+    <p><i>HTML Frames &amp; iFrames — Including Lists Content</i></p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="multimedia.html">🎬 Multimedia</a>
+    <a href="lists.html">📋 Lists</a>
+    <a href="tables.html">📊 Tables</a>
+    <a href="frames.html">🖼️ Frames</a>
+    <a href="form.html">📝 Form</a>
+    <a href="mcq.html">❓ MCQ</a>
+  </nav>
+
+  <div class="content">
+
+    <div class="note">
+      <b>Note:</b> In HTML5, the old <tt>&lt;frameset&gt;</tt> tag is deprecated. 
+      The modern equivalent is the <tt>&lt;iframe&gt;</tt> tag, which embeds another HTML page inside the current page.
+    </div>
+
+    <h2>1. Full-Width Frame — Lists Page (Task 3 included here)</h2>
+    <p>The frame below embeds the <b>lists.html</b> page:</p>
+
+    <div class="frame-container">
+      <iframe 
+        src="lists.html" 
+        width="100%" 
+        height="500" 
+        title="Lists Page embedded in frame"
+        scrolling="yes">
+        Your browser does not support iframes.
+      </iframe>
+    </div>
+
+    <h2>2. Two Frames Side by Side</h2>
+    <p>Showing <b>multimedia.html</b> and <b>lists.html</b> side by side:</p>
+
+    <div class="side-by-side">
+      <div class="frame-container">
+        <iframe 
+          src="multimedia.html" 
+          width="100%" 
+          height="400" 
+          title="Multimedia page frame"
+          scrolling="yes">
+          Your browser does not support iframes.
+        </iframe>
+      </div>
+      <div class="frame-container">
+        <iframe 
+          src="lists.html" 
+          width="100%" 
+          height="400" 
+          title="Lists page frame"
+          scrolling="yes">
+          Your browser does not support iframes.
+        </iframe>
+      </div>
+    </div>
+
+    <h2>3. Frame with External Website</h2>
+    <p>An iframe can also embed external websites (if they allow it):</p>
+    <div class="frame-container">
+      <iframe 
+        src="https://www.w3schools.com/html/html_iframe.asp" 
+        width="100%" 
+        height="400" 
+        title="W3Schools iframe tutorial"
+        scrolling="yes">
+        Your browser does not support iframes.
+      </iframe>
+    </div>
+
+    <h2>4. Old Frameset Method (Reference Code)</h2>
+    <div class="note">
+      <p>The old HTML frameset code (no longer used in HTML5) looked like this:</p>
+      <pre style="background:#eee;padding:10px;border-radius:4px;">
+&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN"&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Frames Example&lt;/title&gt;&lt;/head&gt;
+&lt;frameset cols="50%,50%"&gt;
+    &lt;frame src="lists.html" name="left_frame"&gt;
+    &lt;frame src="multimedia.html" name="right_frame"&gt;
+&lt;/frameset&gt;
+&lt;/html&gt;
+      </pre>
+    </div>
+
+  </div>
+
+  <footer>
+    <p><small>&copy; 2025 Shokhmirzo Abdukhalilov | ISMA University</small></p>
+  </footer>
+
+</body>
+</html>

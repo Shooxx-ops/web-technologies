@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MCQ Page - Web Technologies Quiz</title>
+  <style>
+    body { background: #fce4ec; font-family: Georgia, serif; margin: 0; padding: 20px; }
+    header { background: #880e4f; color: white; padding: 20px; text-align: center; border-radius: 8px; }
+    nav { background: #ad1457; padding: 10px; text-align: center; border-radius: 8px; margin: 10px 0; }
+    nav a { color: #f8bbd0; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .content { background: white; padding: 20px; border-radius: 8px; }
+    .question { background: #fce4ec; padding: 15px; border-radius: 8px; margin: 15px 0; border-left: 5px solid #e91e63; }
+    .question h3 { color: #880e4f; margin-top: 0; }
+    .option { padding: 8px 12px; margin: 5px 0; border-radius: 4px; }
+    .correct { background: #c8e6c9; color: #1b5e20; font-weight: bold; border: 2px solid #4caf50; }
+    .wrong { background: #ffebee; color: #555; }
+    .score { background: #880e4f; color: white; text-align: center; padding: 20px; border-radius: 8px; font-size: 24px; margin: 20px 0; }
+    footer { text-align: center; margin-top: 20px; color: #555; }
+    .legend { background: #f3e5f5; padding: 10px; border-radius: 6px; margin-bottom: 15px; }
+    .interactive-btn { background: #e91e63; color: white; border: none; padding: 12px 30px; font-size: 16px; border-radius: 6px; cursor: pointer; display: block; margin: 20px auto; }
+    .interactive-btn:hover { background: #880e4f; }
+    .options-interactive .option { cursor: pointer; transition: background 0.2s; }
+    .options-interactive .option:hover { background: #f8bbd0; }
+    .options-interactive .option.selected-correct { background: #c8e6c9; color: #1b5e20; font-weight: bold; border: 2px solid #4caf50; }
+    .options-interactive .option.selected-wrong { background: #ffcdd2; color: #c62828; border: 2px solid #f44336; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>❓ MCQ Page</h1>
+    <p><i>Web Technologies — Multiple Choice Quiz (12 Questions)</i></p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="multimedia.html">🎬 Multimedia</a>
+    <a href="lists.html">📋 Lists</a>
+    <a href="tables.html">📊 Tables</a>
+    <a href="frames.html">🖼️ Frames</a>
+    <a href="form.html">📝 Form</a>
+    <a href="mcq.html">❓ MCQ</a>
+  </nav>
+
+  <div class="content">
+
+    <div class="legend">
+      <span style="background:#c8e6c9; padding:4px 10px; border-radius:4px; color:#1b5e20; font-weight:bold;">✅ Green = Correct Answer</span>
+      &nbsp;&nbsp;
+      <span style="background:#ffebee; padding:4px 10px; border-radius:4px; color:#555;">❌ White/Red = Incorrect</span>
+    </div>
+
+    <!-- Q1 -->
+    <div class="question">
+      <h3>Question 1: What is the role of web technologies?</h3>
+      <div class="option correct">✅ a) To design and develop websites</div>
+      <div class="option wrong">b) To ensure the security of the web</div>
+      <div class="option wrong">c) To optimize web page loading speed</div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="question">
+      <h3>Question 2: Which language is used for structuring web content?</h3>
+      <div class="option wrong">a) CSS</div>
+      <div class="option correct">✅ b) HTML</div>
+      <div class="option wrong">c) JavaScript</div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="question">
+      <h3>Question 3: What does HTML stand for?</h3>
+      <div class="option wrong">a) Hyper Transfer Markup Language</div>
+      <div class="option correct">✅ b) Hypertext Markup Language</div>
+      <div class="option wrong">c) Hyperlink and Text Markup Language</div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="question">
+      <h3>Question 4: Which HTML tag is used to define the structure of an HTML document?</h3>
+      <div class="option wrong">a) &lt;header&gt;</div>
+      <div class="option wrong">b) &lt;body&gt;</div>
+      <div class="option correct">✅ c) &lt;html&gt;</div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="question">
+      <h3>Question 5: Which tag is used to create a hyperlink in HTML?</h3>
+      <div class="option wrong">a) &lt;link&gt;</div>
+      <div class="option correct">✅ b) &lt;a&gt;</div>
+      <div class="option wrong">c) &lt;href&gt;</div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="question">
+      <h3>Question 6: What does the &lt;br&gt; tag do in HTML?</h3>
+      <div class="option wrong">a) Adds a horizontal line</div>
+      <div class="option correct">✅ b) Breaks the line and starts a new line</div>
+      <div class="option wrong">c) Creates a bullet point list</div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="question">
+      <h3>Question 7: Which HTML tag is used for creating an ordered list?</h3>
+      <div class="option correct">✅ a) &lt;ol&gt;</div>
+      <div class="option wrong">b) &lt;ul&gt;</div>
+      <div class="option wrong">c) &lt;li&gt;</div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="question">
+      <h3>Question 8: Which tag is used to add an image to an HTML document?</h3>
+      <div class="option correct">✅ a) &lt;img&gt;</div>
+      <div class="option wrong">b) &lt;src&gt;</div>
+      <div class="option wrong">c) &lt;image&gt;</div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="question">
+      <h3>Question 9: What is the purpose of the &lt;meta&gt; tag in HTML?</h3>
+      <div class="option wrong">a) Defines the character encoding for the document</div>
+      <div class="option correct">✅ b) Adds a metadata description of the webpage</div>
+      <div class="option wrong">c) Specifies the background color of the webpage</div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="question">
+      <h3>Question 10: Which HTML element is used for creating a table?</h3>
+      <div class="option correct">✅ a) &lt;table&gt;</div>
+      <div class="option wrong">b) &lt;tabular&gt;</div>
+      <div class="option wrong">c) &lt;tr&gt;</div>
+    </div>
+
+    <!-- Q11 -->
+    <div class="question">
+      <h3>Question 11: Which HTML tag is used for defining the structure of an HTML form?</h3>
+      <div class="option wrong">a) &lt;input&gt;</div>
+      <div class="option correct">✅ b) &lt;form&gt;</div>
+      <div class="option wrong">c) &lt;button&gt;</div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="question">
+      <h3>Question 12: What does HTML5 introduce for playing video and audio in web pages?</h3>
+      <div class="option wrong">a) &lt;media&gt;</div>
+      <div class="option correct">✅ b) &lt;video&gt; and &lt;audio&gt; elements</div>
+      <div class="option wrong">c) &lt;playback&gt;</div>
+    </div>
+
+    <div class="score">
+      🏆 Total Questions: 12 | All Correct Answers Highlighted in Green ✅
+    </div>
+
+  </div>
+
+  <footer>
+    <p><small>&copy; 2025 Shokhmirzo Abdukhalilov | ISMA University | Web Technologies MCQ</small></p>
+  </footer>
+
+</body>
+</html>

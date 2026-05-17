@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lists Page</title>
+  <style>
+    body { background: #fff3e0; font-family: Georgia, serif; margin: 0; padding: 20px; }
+    header { background: #e65100; color: white; padding: 20px; text-align: center; border-radius: 8px; }
+    nav { background: #ef6c00; padding: 10px; text-align: center; border-radius: 8px; margin: 10px 0; }
+    nav a { color: #fff9c4; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .content { background: white; padding: 20px; border-radius: 8px; }
+    .list-section { background: #fff8e1; padding: 15px; border-radius: 6px; margin: 15px 0; border-left: 5px solid #ff9800; }
+    dl dt { font-weight: bold; color: #e65100; margin-top: 10px; }
+    dl dd { margin-left: 20px; color: #555; }
+    footer { text-align: center; margin-top: 20px; color: #555; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📋 Lists Page</h1>
+    <p><i>Bulleted, Numbered &amp; Definition Lists</i></p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="multimedia.html">🎬 Multimedia</a>
+    <a href="lists.html">📋 Lists</a>
+    <a href="tables.html">📊 Tables</a>
+    <a href="frames.html">🖼️ Frames</a>
+    <a href="form.html">📝 Form</a>
+    <a href="mcq.html">❓ MCQ</a>
+  </nav>
+
+  <div class="content">
+
+    <!-- UNORDERED LIST -->
+    <div class="list-section">
+      <h2>1. Bulleted List &lt;ul&gt;</h2>
+      <p>Popular Web Technologies:</p>
+      <ul>
+        <li>HTML - HyperText Markup Language</li>
+        <li>CSS - Cascading Style Sheets</li>
+        <li>JavaScript - Programming language for the web</li>
+        <li>PHP - Server-side scripting language</li>
+        <li>Python - General-purpose programming language</li>
+        <li>React - JavaScript library for UI</li>
+      </ul>
+
+      <h3>Nested Unordered List:</h3>
+      <ul>
+        <li>Frontend
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </li>
+        <li>Backend
+          <ul>
+            <li>Node.js</li>
+            <li>PHP</li>
+            <li>Python</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- ORDERED LIST -->
+    <div class="list-section">
+      <h2>2. Numbered List &lt;ol&gt;</h2>
+      <p>Steps to Create a Website:</p>
+      <ol>
+        <li>Plan the structure and content</li>
+        <li>Create the HTML skeleton</li>
+        <li>Add CSS styling</li>
+        <li>Add JavaScript for interactivity</li>
+        <li>Test the website in different browsers</li>
+        <li>Deploy the website to a server</li>
+        <li>Maintain and update regularly</li>
+      </ol>
+
+      <h3>Ordered List with type="A":</h3>
+      <ol type="A">
+        <li>Design Phase</li>
+        <li>Development Phase</li>
+        <li>Testing Phase</li>
+        <li>Deployment Phase</li>
+      </ol>
+
+      <h3>Ordered List with type="i" (Roman numerals):</h3>
+      <ol type="i">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+      </ol>
+    </div>
+
+    <!-- DEFINITION LIST -->
+    <div class="list-section">
+      <h2>3. Definition List &lt;dl&gt;</h2>
+      <p>Web Technology Glossary:</p>
+      <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language — the standard language for creating web pages and web applications.</dd>
+
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets — a language used to describe the presentation of a document written in HTML.</dd>
+
+        <dt>JavaScript</dt>
+        <dd>A high-level programming language used to create interactive effects within web browsers.</dd>
+
+        <dt>API</dt>
+        <dd>Application Programming Interface — a set of rules that allows programs to talk to each other.</dd>
+
+        <dt>HTTP</dt>
+        <dd>HyperText Transfer Protocol — the foundation of data communication on the World Wide Web.</dd>
+
+        <dt>URL</dt>
+        <dd>Uniform Resource Locator — the address of a specific webpage or file on the Internet.</dd>
+
+        <dt>Browser</dt>
+        <dd>A software application used to access information on the World Wide Web (e.g., Chrome, Firefox, Edge).</dd>
+      </dl>
+    </div>
+
+  </div>
+
+  <footer>
+    <p><small>&copy; 2025 Shokhmirzo Abdukhalilov | ISMA University</small></p>
+  </footer>
+
+</body>
+</html>
